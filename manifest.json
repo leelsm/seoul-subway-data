@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": 2026122501,
+ "effectiveFrom": "2026-12-25",
+ "network": {
+  "path": "v/2026122501/network.json",
+  "sha256": "e832cfe8384357b609bcf5fd8e2a7922e36920f50d779328f3ebb21bb71c19d2",
+  "size": 354494
+ },
+ "timetable": {
+  "path": "v/2026122501/timetable.json",
+  "sha256": "ceef7aeff343a6816f4bbb9db9c257e1f84c4714b8620094203043ffb4ff4a59",
+  "size": 757330
+ }
+}
