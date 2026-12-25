@@ -1,15 +1,15 @@
 {
  "format": 1,
- "version": 2026122501,
+ "version": 2026122502,
  "effectiveFrom": "2026-12-25",
  "network": {
-  "path": "v/2026122501/network.json",
-  "sha256": "e832cfe8384357b609bcf5fd8e2a7922e36920f50d779328f3ebb21bb71c19d2",
+  "path": "v/2026122502/network.json",
+  "sha256": "8c99c7e469719e0c5e11da4ce01dd927f295ccc5a12f11d18ebed1be306fd661",
   "size": 354494
  },
  "timetable": {
-  "path": "v/2026122501/timetable.json",
-  "sha256": "ceef7aeff343a6816f4bbb9db9c257e1f84c4714b8620094203043ffb4ff4a59",
+  "path": "v/2026122502/timetable.json",
+  "sha256": "1a93013c70c21ef91d037e888ca99ec775781c27af988b63f622184742786ff5",
   "size": 757330
  }
 }
